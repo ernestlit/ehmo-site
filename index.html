@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b35">
+  <meta name="description" content="Ehmo Network brings flexible wireless internet access to communities. Connect through sponsored free WiFi or prepaid access.">
+  <title>Ehmo Network | Internet that moves with you</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { ink: '#071b35', navy: '#0b2545', skybrand: '#39a9ff', mint: '#a7f3d0' },
+        boxShadow: { glow: '0 20px 70px rgba(57,169,255,.18)' }
+      }}
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mesh-bg { background-image: radial-gradient(circle at 15% 20%, rgba(57,169,255,.18), transparent 28%), radial-gradient(circle at 85% 15%, rgba(167,243,208,.12), transparent 25%), linear-gradient(135deg,#071b35 0%,#0b2545 55%,#102f53 100%); }
+    .grid-pattern { background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg,rgba(255,255,255,.045) 1px, transparent 1px); background-size: 34px 34px; }
+    .faq-panel[hidden] { display: none; }
+    :focus-visible { outline: 3px solid #39a9ff; outline-offset: 3px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-ink/95 text-white backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3" aria-label="Ehmo Network home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-skybrand text-lg font-black text-ink">e</span>
+        <span class="text-lg font-extrabold tracking-tight">ehmo<span class="text-skybrand">.</span><span class="ml-1 text-xs font-semibold tracking-widest text-slate-300">NETWORK</span></span>
+      </a>
+      <div class="hidden items-center gap-8 text-sm font-medium text-slate-200 md:flex">
+        <a class="transition hover:text-skybrand" href="#how">How it works</a>
+        <a class="transition hover:text-skybrand" href="#connect">Get connected</a>
+        <a class="transition hover:text-skybrand" href="#business">For business</a>
+        <a class="transition hover:text-skybrand" href="#faq">FAQs</a>
+      </div>
+      <a href="#connect" class="hidden rounded-full bg-skybrand px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-white md:inline-flex">Explore WiFi</a>
+      <button id="menu-toggle" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/20 md:hidden" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden border-t border-white/10 px-5 pb-5 md:hidden">
+      <div class="flex flex-col gap-4 pt-4 text-sm font-medium">
+        <a href="#how">How it works</a><a href="#connect">Get connected</a><a href="#business">For business</a><a href="#faq">FAQs</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="mesh-bg relative isolate overflow-hidden text-white">
+      <div class="grid-pattern absolute inset-0 -z-10 opacity-60"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 md:py-28 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
+        <div>
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-skybrand/40 bg-skybrand/10 px-4 py-2 text-xs font-bold uppercase tracking-[.18em] text-sky-200"><span class="h-2 w-2 rounded-full bg-mint"></span> A new way to get online</div>
+          <h1 class="max-w-2xl text-5xl font-black leading-[1.06] tracking-tight sm:text-6xl lg:text-7xl">Good internet.<br><span class="text-skybrand">More possibilities.</span></h1>
+          <p class="mt-7 max-w-xl text-lg leading-8 text-slate-300">Connect to your community through Ehmo WiFi™. Enjoy sponsored free access or choose prepaid internet that works around your needs.</p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#connect" class="inline-flex items-center justify-center rounded-full bg-skybrand px-7 py-4 font-extrabold text-ink shadow-glow transition hover:-translate-y-0.5 hover:bg-white">Find your way online <span class="ml-2">→</span></a>
+            <a href="#how" class="inline-flex items-center justify-center rounded-full border border-white/25 px-7 py-4 font-bold text-white transition hover:bg-white/10">See how it works</a>
+          </div>
+          <p class="mt-6 text-sm text-slate-400">Starting in Botshabelo, Free State.</p>
+        </div>
+        <div class="relative mx-auto w-full max-w-lg">
+          <div class="absolute -inset-5 rounded-[2.5rem] bg-skybrand/10 blur-2xl"></div>
+          <div class="relative rounded-[2rem] border border-white/15 bg-white/[.08] p-6 shadow-2xl backdrop-blur">
+            <div class="flex items-center justify-between">
+              <div><p class="text-xs font-bold uppercase tracking-[.2em] text-slate-400">Your connection</p><p class="mt-1 text-xl font-extrabold">Ehmo WiFi™</p></div>
+              <span class="rounded-full bg-mint/15 px-3 py-1.5 text-xs font-bold text-mint">Wireless access</span>
+            </div>
+            <div class="my-8 flex items-center justify-center">
+              <div class="relative grid h-56 w-56 place-items-center rounded-full border border-skybrand/25 bg-skybrand/5">
+                <div class="absolute h-44 w-44 rounded-full border border-skybrand/30"></div><div class="absolute h-32 w-32 rounded-full border border-skybrand/40"></div>
+                <div class="grid h-20 w-20 place-items-center rounded-3xl bg-skybrand text-ink shadow-glow">
+                  <svg class="h-10 w-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 9a11 11 0 0 1 14 0M8 12a6.5 6.5 0 0 1 8 0m-5 4h2m-1 4h.01"/></svg>
+                </div>
+                <span class="absolute left-2 top-12 rounded-xl border border-white/10 bg-ink px-3 py-2 text-xs font-semibold">Community</span>
+                <span class="absolute bottom-7 right-0 rounded-xl border border-white/10 bg-ink px-3 py-2 text-xs font-semibold">You</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="rounded-2xl bg-white/10 p-4"><p class="text-xs text-slate-400">Option 01</p><p class="mt-1 font-bold">Sponsored WiFi</p><p class="mt-1 text-xs text-slate-300">Connect through campaigns</p></div>
+              <div class="rounded-2xl bg-white/10 p-4"><p class="text-xs text-slate-400">Option 02</p><p class="mt-1 font-bold">Prepaid WiFi</p><p class="mt-1 text-xs text-slate-300">Top up when you need it</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-1 bg-gradient-to-r from-skybrand via-mint to-skybrand"></div>
+    </section>
+
+    <section class="mx-auto grid max-w-7xl gap-6 px-5 py-12 sm:grid-cols-3 lg:px-8">
+      <div class="flex gap-4"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-sky-100 text-xl">📶</span><div><h2 class="font-extrabold">Wireless by design</h2><p class="mt-1 text-sm leading-6 text-slate-600">Our mesh network brings WiFi access closer to communities.</p></div></div>
+      <div class="flex gap-4"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-emerald-100 text-xl">🎁</span><div><h2 class="font-extrabold">Free or prepaid</h2><p class="mt-1 text-sm leading-6 text-slate-600">Choose sponsored access or manage your own prepaid use.</p></div></div>
+      <div class="flex gap-4"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-violet-100 text-xl">📱</span><div><h2 class="font-extrabold">Easy to access</h2><p class="mt-1 text-sm leading-6 text-slate-600">Get online using a WiFi-enabled phone, tablet or laptop.</p></div></div>
+    </section>
+
+    <section id="how" class="bg-white py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-2xl"><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-600">Simple by design</p><h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Your connection, your choice.</h2><p class="mt-4 leading-7 text-slate-600">Ehmo WiFi™ uses a wireless mesh network to distribute internet access. Pick the option that suits you.</p></div>
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          <article class="rounded-3xl border border-slate-200 bg-slate-50 p-8 transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-100 text-2xl">✨</div>
+            <p class="mt-7 text-xs font-extrabold uppercase tracking-[.18em] text-emerald-700">Sponsored access</p>
+            <h3 class="mt-2 text-2xl font-black">Free WiFi</h3>
+            <p class="mt-3 leading-7 text-slate-600">Connect to an Ehmo WiFi hotspot and access complimentary internet by engaging with sponsored advertising campaigns.</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700"><li class="flex gap-2"><span class="font-black text-emerald-600">✓</span> No prepaid bundle needed for sponsored sessions</li><li class="flex gap-2"><span class="font-black text-emerald-600">✓</span> Advertisers help fund community access</li><li class="flex gap-2"><span class="font-black text-emerald-600">✓</span> Connect through the captive portal</li></ul>
+            <a href="#connect" class="mt-8 inline-flex font-extrabold text-emerald-700 hover:text-emerald-900">How to connect <span class="ml-2">→</span></a>
+          </article>
+          <article class="rounded-3xl border border-sky-200 bg-ink p-8 text-white shadow-glow transition hover:-translate-y-1">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-skybrand/15 text-2xl">⚡</div>
+            <p class="mt-7 text-xs font-extrabold uppercase tracking-[.18em] text-sky-300">Flexible access</p>
+            <h3 class="mt-2 text-2xl font-black">Prepaid WiFi</h3>
+            <p class="mt-3 leading-7 text-slate-300">Recharge your Ehmo wallet and use prepaid internet when you need it. Stay in control without a long-term monthly contract.</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-200"><li class="flex gap-2"><span class="font-black text-skybrand">✓</span> Top up your wallet</li><li class="flex gap-2"><span class="font-black text-skybrand">✓</span> Choose prepaid access</li><li class="flex gap-2"><span class="font-black text-skybrand">✓</span> Manage access through Ehmo's app or portal</li></ul>
+            <a href="#connect" class="mt-8 inline-flex font-extrabold text-skybrand hover:text-white">Explore prepaid access <span class="ml-2">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="mesh-bg text-white">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-2 lg:items-center lg:px-8">
+        <div><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-300">Get started</p><h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Getting online is easy.</h2><p class="mt-4 max-w-xl leading-7 text-slate-300">Use a WiFi-enabled device and look for an Ehmo WiFi hotspot in your area. Availability is currently focused on our initial rollout in Botshabelo.</p>
+          <div class="mt-8 space-y-6">
+            <div class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-skybrand font-black text-ink">1</span><div><h3 class="font-extrabold">Find Ehmo WiFi</h3><p class="mt-1 text-sm leading-6 text-slate-300">Open WiFi settings and select the Ehmo network when it is available.</p></div></div>
+            <div class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-skybrand font-black text-ink">2</span><div><h3 class="font-extrabold">Open the portal</h3><p class="mt-1 text-sm leading-6 text-slate-300">Follow the captive portal prompts to sign in or get started.</p></div></div>
+            <div class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-skybrand font-black text-ink">3</span><div><h3 class="font-extrabold">Choose your access</h3><p class="mt-1 text-sm leading-6 text-slate-300">Use an available sponsored session or your prepaid wallet.</p></div></div>
+          </div>
+        </div>
+        <div class="rounded-3xl border border-white/15 bg-white/[.08] p-7 backdrop-blur sm:p-9">
+          <div class="flex items-center gap-3"><span class="text-2xl">📍</span><div><h3 class="text-xl font-black">Are we in your area?</h3><p class="text-sm text-slate-300">Check our initial service area.</p></div></div>
+          <form id="coverage-form" class="mt-7 space-y-4">
+            <label for="area" class="block text-sm font-semibold text-slate-200">Your suburb or area</label>
+            <input id="area" name="area" required maxlength="100" placeholder="e.g. Botshabelo, Section ..." class="w-full rounded-xl border border-white/20 bg-ink/70 px-4 py-3.5 text-white placeholder:text-slate-500 focus:border-skybrand focus:outline-none">
+            <button class="w-full rounded-xl bg-skybrand px-5 py-3.5 font-extrabold text-ink transition hover:bg-white" type="submit">Check rollout area</button>
+            <p id="coverage-result" class="hidden rounded-xl border border-skybrand/30 bg-skybrand/10 p-4 text-sm leading-6 text-sky-100" role="status" aria-live="polite"></p>
+          </form>
+          <p class="mt-5 text-xs leading-5 text-slate-400">This is an introductory area enquiry, not a live network coverage lookup. Exact hotspot availability must be confirmed by Ehmo Network.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-slate-100 py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-2xl"><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-600">At home</p><h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">WiFi that reaches inside.</h2><p class="mt-4 leading-7 text-slate-600">An optional home WiFi installation can extend access into your household, using Ehmo's wireless network. Ask about availability in your area.</p></div>
+        <div class="mt-9 flex flex-col justify-between gap-6 rounded-3xl bg-white p-7 shadow-sm sm:flex-row sm:items-center sm:p-9"><div><h3 class="text-xl font-extrabold">Need a connection at home?</h3><p class="mt-2 max-w-xl text-sm leading-6 text-slate-600">Tell us where you are and our team can advise on the available options.</p></div><a href="#business" class="shrink-0 rounded-full bg-ink px-6 py-3 font-bold text-white transition hover:bg-sky-700">Enquire about installation</a></div>
+      </div>
+    </section>
+
+    <section id="business" class="bg-white py-20">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:items-center lg:px-8">
+        <div><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-600">Connect more than customers</p><h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">A network for local business and community.</h2><p class="mt-4 leading-7 text-slate-600">Ehmo Network supports organisations that need connectivity and brands that want to reach local audiences.</p></div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <article class="rounded-2xl border border-slate-200 p-6"><span class="text-2xl">📣</span><h3 class="mt-4 font-extrabold">Advertise with Ehmo</h3><p class="mt-2 text-sm leading-6 text-slate-600">Sponsor internet access and deliver campaigns through the Ehmo advertising platform.</p><a href="#enquiry" class="mt-4 inline-block text-sm font-bold text-sky-700">Make an enquiry →</a></article>
+          <article class="rounded-2xl border border-slate-200 p-6"><span class="text-2xl">🏢</span><h3 class="mt-4 font-extrabold">Business connectivity</h3><p class="mt-2 text-sm leading-6 text-slate-600">Explore wireless connectivity options for businesses, schools, clinics and organisations.</p><a href="#enquiry" class="mt-4 inline-block text-sm font-bold text-sky-700">Make an enquiry →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="enquiry" class="bg-slate-100 py-20">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
+        <div><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-600">Let's talk</p><h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Have a question?</h2><p class="mt-4 leading-7 text-slate-600">Tell us what you need. This enquiry form is a front-end demo and is not connected to a live inbox yet.</p></div>
+        <form id="enquiry-form" class="rounded-3xl bg-white p-7 shadow-sm sm:p-9">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div><label for="name" class="mb-2 block text-sm font-bold">Your name</label><input id="name" name="name" required maxlength="100" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-skybrand focus:outline-none"></div>
+            <div><label for="email" class="mb-2 block text-sm font-bold">Email address</label><input id="email" name="email" type="email" required maxlength="150" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-skybrand focus:outline-none"></div>
+            <div class="sm:col-span-2"><label for="interest" class="mb-2 block text-sm font-bold">I'm interested in</label><select id="interest" name="interest" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 focus:border-skybrand focus:outline-none"><option>Prepaid WiFi</option><option>Sponsored free WiFi</option><option>Home WiFi installation</option><option>Business connectivity</option><option>Advertising with Ehmo</option><option>Other</option></select></div>
+            <div class="sm:col-span-2"><label for="message" class="mb-2 block text-sm font-bold">Message</label><textarea id="message" name="message" rows="4" required maxlength="1500" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-skybrand focus:outline-none" placeholder="How can we help?"></textarea></div>
+          </div>
+          <button type="submit" class="mt-5 rounded-full bg-ink px-7 py-3.5 font-bold text-white transition hover:bg-sky-700">Prepare enquiry</button>
+          <p id="enquiry-result" class="mt-4 hidden rounded-xl bg-emerald-50 p-4 text-sm leading-6 text-emerald-800" role="status" aria-live="polite"></p>
+          <p class="mt-3 text-xs text-slate-500">No information is sent or stored by this demo form.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="bg-white py-20">
+      <div class="mx-auto max-w-4xl px-5 lg:px-8">
+        <div class="text-center"><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-600">Good to know</p><h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Frequently asked questions</h2></div>
+        <div class="mt-10 divide-y divide-slate-200 border-y border-slate-200">
+          <div class="py-5"><button class="faq-trigger flex w-full items-center justify-between gap-4 text-left font-extrabold" aria-expanded="false"><span>Is Ehmo Network a fibre provider?</span><span class="faq-icon text-xl text-sky-600">+</span></button><div class="faq-panel pt-3 text-sm leading-7 text-slate-600" hidden>No. Ehmo distributes internet access through its own wireless mesh network. It is not a fibre-to-the-home service.</div></div>
+          <div class="py-5"><button class="faq-trigger flex w-full items-center justify-between gap-4 text-left font-extrabold" aria-expanded="false"><span>How does sponsored free WiFi work?</span><span class="faq-icon text-xl text-sky-600">+</span></button><div class="faq-panel pt-3 text-sm leading-7 text-slate-600" hidden>Connect to an Ehmo hotspot and follow the captive portal prompts. Complimentary access is supported by sponsored advertising campaigns.</div></div>
+          <div class="py-5"><button class="faq-trigger flex w-full items-center justify-between gap-4 text-left font-extrabold" aria-expanded="false"><span>Do I need a monthly contract?</span><span class="faq-icon text-xl text-sky-600">+</span></button><div class="faq-panel pt-3 text-sm leading-7 text-slate-600" hidden>Prepaid access is designed around wallet top-ups, rather than a long-term monthly subscription.</div></div>
+          <div class="py-5"><button class="faq-trigger flex w-full items-center justify-between gap-4 text-left font-extrabold" aria-expanded="false"><span>Where is Ehmo WiFi available?</span><span class="faq-icon text-xl text-sky-600">+</span></button><div class="faq-panel pt-3 text-sm leading-7 text-slate-600" hidden>The initial deployment is in Botshabelo, Free State. Availability at a specific address or hotspot must be confirmed.</div></div>
+          <div class="py-5"><button class="faq-trigger flex w-full items-center justify-between gap-4 text-left font-extrabold" aria-expanded="false"><span>Can I connect my home?</span><span class="faq-icon text-xl text-sky-600">+</span></button><div class="faq-panel pt-3 text-sm leading-7 text-slate-600" hidden>An optional home WiFi installation may extend the wireless service into your household, subject to availability.</div></div>
+        </div>
+      </div>
+    </section>
+    <section class="mesh-bg px-5 py-16 text-center text-white"><p class="text-xs font-extrabold uppercase tracking-[.2em] text-sky-300">Step into a connected community</p><h2 class="mx-auto mt-3 max-w-2xl text-3xl font-black sm:text-4xl">The internet should open doors.</h2><p class="mx-auto mt-4 max-w-xl leading-7 text-slate-300">Discover a more flexible way to get connected with Ehmo Network.</p><a href="#connect" class="mt-8 inline-flex rounded-full bg-skybrand px-7 py-3.5 font-extrabold text-ink hover:bg-white">Get connected <span class="ml-2">→</span></a></section>
+  </main>
+
+  <footer class="bg-ink text-slate-300">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div class="sm:col-span-2"><a href="#home" class="text-xl font-black text-white">ehmo<span class="text-skybrand">.</span> NETWORK</a><p class="mt-4 max-w-sm text-sm leading-6 text-slate-400">Wireless internet access designed to bring more possibilities to local communities.</p></div>
+      <div><h3 class="font-extrabold text-white">Explore</h3><ul class="mt-4 space-y-3 text-sm"><li><a class="hover:text-skybrand" href="#how">How it works</a></li><li><a class="hover:text-skybrand" href="#connect">Get connected</a></li><li><a class="hover:text-skybrand" href="#business">Business</a></li></ul></div>
+      <div><h3 class="font-extrabold text-white">Information</h3><ul class="mt-4 space-y-3 text-sm"><li><a class="hover:text-skybrand" href="#faq">FAQs</a></li><li><a class="hover:text-skybrand" href="#enquiry">Enquiries</a></li><li class="text-slate-500">Botshabelo, Free State</li></ul></div>
+    </div>
+    <div class="border-t border-white/10"><div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-slate-500 sm:flex-row sm:justify-between lg:px-8"><p>© <span id="year"></span> Ehmo Network. All rights reserved.</p><p>Wireless connectivity for communities.</p></div></div>
+  </footer>
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      menuToggle.setAttribute('aria-label', expanded ? 'Open navigation' : 'Close navigation');
+      mobileMenu.classList.toggle('hidden', expanded);
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+    }));
+    document.querySelectorAll('.faq-trigger').forEach(button => {
+      button.addEventListener('click', () => {
+        const open = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', String(!open));
+        button.querySelector('.faq-icon').textContent = open ? '+' : '−';
+        button.nextElementSibling.hidden = open;
+      });
+    });
+    document.getElementById('coverage-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const area = document.getElementById('area').value.trim();
+      const result = document.getElementById('coverage-result');
+      result.textContent = 'Thanks for checking ' + area + '. Ehmo Network is in its initial rollout in Botshabelo, Free State. This form cannot confirm live hotspot coverage yet; please submit an enquiry so the team can verify availability.';
+      result.classList.remove('hidden');
+    });
+    document.getElementById('enquiry-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+      const data = new FormData(form);
+      const subject = encodeURIComponent('Ehmo Network enquiry: ' + data.get('interest'));
+      const body = encodeURIComponent('Name: ' + data.get('name') + '\nEmail: ' + data.get('email') + '\nInterest: ' + data.get('interest') + '\n\n' + data.get('message'));
+      const result = document.getElementById('enquiry-result');
+      result.textContent = 'Your enquiry has been checked in this demo. It has not been sent because a live Ehmo contact address or enquiry backend has not yet been configured. You can copy your message details from the fields before leaving this page.';
+      result.classList.remove('hidden');
+      result.dataset.mailtoSubject = subject;
+      result.dataset.mailtoBody = body;
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
